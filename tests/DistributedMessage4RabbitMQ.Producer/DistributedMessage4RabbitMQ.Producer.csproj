@@ -12,6 +12,7 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\..\src\DistributedMessage4RabbitMQ\DistributedMessage4RabbitMQ.csproj" />
     <ProjectReference Include="..\DistributedMessage4RabbitMQ.Shared\DistributedMessage4RabbitMQ.Shared.csproj" />
   </ItemGroup>
  

@@ -2,12 +2,12 @@
 
 	<PropertyGroup>
 		<Nullable>enable</Nullable>
-		<TargetFrameworks>net6.0;net7.0;net8.0;</TargetFrameworks>
+		<TargetFrameworks>net8.0;</TargetFrameworks>
 		<GeneratePackageOnBuild>True</GeneratePackageOnBuild>
 		<Title>DistributedMessage4RabbitMQ</Title>
-		<Version>2.0.0</Version>
-		<Authors>Jun Wan</Authors>
-		<Company>Jun Wan</Company>
+		<Version>2.1.0</Version>
+		<Authors>ChangeXin Wan</Authors>
+		<Company>ChangeXin Wan</Company>
 		<PackageIcon>icon.png</PackageIcon>
 		<Description>
 An open-source lightweight distributed messaging bus library (RabbitMQ).
@@ -15,11 +15,11 @@ An open-source lightweight distributed messaging bus library (RabbitMQ).
 Add Service:
 services.AddDistributedMessage4RabbitMQ(configure =&gt;
 {
-configure.HostName = "localhost";
-configure.VirtualHost = "/";
-configure.Port = 5672;
-configure.UserName = "admin";
-configure.Password = "admin";
+  configure.HostName = "localhost";
+  configure.VirtualHost = "/";
+  configure.Port = 5672;
+  configure.UserName = "admin";
+  configure.Password = "admin";
 },
 Assembly.GetExecutingAssembly());
 
@@ -29,7 +29,7 @@ await messageBus.PublishAsync(new HelloMessage() { Message = "Hello" });
 		<Title>Microsoft.Extensions.DistributedMessage4RabbitMQ</Title>
 		<RootNamespace>Microsoft.Extensions.DistributedMessage4RabbitMQ</RootNamespace>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
-		<RepositoryUrl>https://github.com/june-it/DistributedMessage4RabbitMQ.git</RepositoryUrl>
+		<RepositoryUrl>https://github.com/wanchangxin-cn/DistributedMessage4RabbitMQ.git</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
 		<GenerateDocumentationFile>True</GenerateDocumentationFile>
 		<PackageTags>DistributedMessage4RabbitMQ;RabbitMQ;DistributedEvent;RPC</PackageTags>
@@ -54,18 +54,6 @@ await messageBus.PublishAsync(new HelloMessage() { Message = "Hello" });
 		<PackageReference Include="Microsoft.CSharp" Version="4.5.0" />
 		<PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
 		<PackageReference Include="RabbitMQ.Client" Version="6.7.0" />
-	</ItemGroup>
-	<ItemGroup Condition="'$(TargetFramework)'=='net6.0'">
-		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="6.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="6.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="6.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="6.0.0" />
-	</ItemGroup>
-	<ItemGroup Condition="'$(TargetFramework)'=='net7.0'">
-		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="7.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Hosting.Abstractions" Version="7.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" Version="7.0.0" />
-		<PackageReference Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="7.0.0" />
 	</ItemGroup>
 	<ItemGroup Condition="'$(TargetFramework)'=='net8.0'">
 		<PackageReference Include="Microsoft.Extensions.Configuration.Abstractions" Version="8.0.0" />

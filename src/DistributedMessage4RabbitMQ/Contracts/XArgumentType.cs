@@ -1,9 +1,8 @@
-﻿namespace Microsoft.Extensions.DistributedMessage4RabbitMQ.Contracts
+﻿namespace Microsoft.Extensions.DistributedMessage4RabbitMQ.Contracts;
+
+public enum XArgumentType
 {
-    public enum XArgumentType
-    {
-        ExchangeDeclare,
-        QueueDeclare,
-        QueueBind,
-    }
+    ExchangeDeclare,
+    QueueDeclare,
+    QueueBind,
 }
