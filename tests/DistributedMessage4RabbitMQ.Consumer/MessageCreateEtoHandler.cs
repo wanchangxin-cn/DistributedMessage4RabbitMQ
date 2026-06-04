@@ -3,11 +3,11 @@ using DistributedMessage4RabbitMQ.Shared;
 
 namespace DistributedMessage4RabbitMQ.Consumer
 {
-    public class MessageCreateEtoHandler : IDistributedEventHandler<MessageCreateEto>
-    {
-        public async Task HandleAsync(MessageCreateEto eventData, CancellationToken cancellationToken = default)
-        {
-            await Task.CompletedTask;
-        }
-    }
+    //public class MessageCreateEtoHandler : IDistributedEventHandler<MessageCreateEto>
+    //{
+    //    public async Task HandleAsync(MessageCreateEto eventData, CancellationToken cancellationToken = default)
+    //    {
+    //        await Task.CompletedTask;
+    //    }
+    //}
 }

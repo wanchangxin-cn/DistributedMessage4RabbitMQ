@@ -1,6 +1,5 @@
-﻿namespace Microsoft.Extensions.DistributedMessage4RabbitMQ
+﻿namespace Microsoft.Extensions.DistributedMessage4RabbitMQ;
+
+public interface IDistributedEvent : IHasMessageMetadata
 {
-    public interface IDistributedEvent : IHasMessageMetadata
-    {
-    }
 }

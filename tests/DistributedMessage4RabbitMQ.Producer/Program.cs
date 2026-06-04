@@ -1,10 +1,10 @@
-﻿using System.Reflection;
+﻿using DistributedMessage4RabbitMQ.Shared;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
 using Microsoft.Extensions.DistributedMessage4RabbitMQ;
 using Microsoft.Extensions.Hosting;
 using Microsoft.Extensions.Logging;
-using DistributedMessage4RabbitMQ.Shared;
+using System.Reflection;
 
 namespace DistributedMessage4RabbitMQ.Producer
 {
@@ -32,14 +32,11 @@ namespace DistributedMessage4RabbitMQ.Producer
                        configure.UserName = "admin";
                        configure.Password = "admin";
                        configure.RoutingKeyPrefix = $"123.123.";
-                       configure.ExchangeOptions.Name = "MultiwayLogistics";
+                       configure.ExchangeOptions.Name = "MyExchange";
                        configure.ExchangeOptions.ExchangeType = "topic";
                        configure.ExchangeOptions.Durable = true;
-                       configure.QueueOptions.Name = "Identity";
                        configure.QueueOptions.Durable = true;
                    },
-
-
                    Assembly.GetExecutingAssembly());
 
 

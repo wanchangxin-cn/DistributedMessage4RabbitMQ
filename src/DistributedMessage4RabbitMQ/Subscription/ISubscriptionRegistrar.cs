@@ -1,16 +1,15 @@
 ﻿using System;
 
-namespace Microsoft.Extensions.DistributedMessage4RabbitMQ.Subscription
+namespace Microsoft.Extensions.DistributedMessage4RabbitMQ.Subscription;
+
+/// <summary>
+/// Represents an interface for subscription registration.
+/// </summary>
+public interface ISubscriptionRegistrar
 {
     /// <summary>
-    /// Represents an interface for subscription registration.
+    /// Subscribes to a collection of message types.
     /// </summary>
-    public interface ISubscriptionRegistrar
-    {
-        /// <summary>
-        /// Subscribes to a collection of message types.
-        /// </summary>
-        /// <param name="messagetypes"></param>
-        void Subscribe(params Type[] messagetypes);
-    }
+    /// <param name="messagetypes"></param>
+    void Subscribe(params Type[] messagetypes);
 }

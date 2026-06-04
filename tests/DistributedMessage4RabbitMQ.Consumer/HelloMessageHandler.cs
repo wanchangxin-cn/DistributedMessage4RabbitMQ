@@ -5,9 +5,10 @@ namespace DistributedMessage4RabbitMQ.Consumer
 {
     public class HelloMessageHandler : IDistributedEventHandler<HelloMessage>
     {
-        public Task HandleAsync(HelloMessage eventData, CancellationToken cancellationToken = default)
+        public async Task HandleAsync(HelloMessage eventData, CancellationToken cancellationToken = default)
         {
-            throw new Exception("A");
+            Console.WriteLine(eventData.Message);
+            await Task.CompletedTask;
         }
     }
 }

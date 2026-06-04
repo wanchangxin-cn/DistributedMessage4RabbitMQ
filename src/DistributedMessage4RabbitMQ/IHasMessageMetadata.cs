@@ -1,10 +1,9 @@
-﻿namespace Microsoft.Extensions.DistributedMessage4RabbitMQ
+﻿namespace Microsoft.Extensions.DistributedMessage4RabbitMQ;
+
+public interface IHasMessageMetadata
 {
-    public interface IHasMessageMetadata
-    {
-        /// <summary>
-        /// The metadata of the message.
-        /// </summary>
-        MessageMetadata Metadata { get; }
-    }
+    /// <summary>
+    /// The metadata of the message.
+    /// </summary>
+    MessageMetadata Metadata { get; }
 }
